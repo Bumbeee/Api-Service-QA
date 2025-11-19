@@ -1,0 +1,11 @@
+# Ignore IDE settings
+.vscode/
+
+# Ignore all log files
+*.log
+
+# Ignore all executable files
+*.exe
+
+# Ignore Environment Variables(.env) file
+.env
